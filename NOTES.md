@@ -1,0 +1,8 @@
+- City aliases and casing were handled inconsistently; normalization now trims whitespace and compares aliases case-insensitively.
+- Experience parsing selected the last number, excluding valid ranges such as 0-2 and 1-3 years; it now selects the minimum.
+- Duplicate detection was case-sensitive and treated analytics URL parameters as unique; keys are normalized and tracking parameters are removed.
+- Kept the original public function names and did not modify the supplied tests.
+- Added a mobile-first fresher feed with city filtering, role/company search, newest-first sorting, and empty/error states.
+- Used the supplied fictional `data/jobs.json`; no external job data or backend service was added.
+- Did not add a Python HTTP API because the Frontend track was selected.
+- Deployment and public GitHub push remain to be completed from the owner's accounts.
